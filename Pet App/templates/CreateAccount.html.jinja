@@ -1,0 +1,93 @@
+<!DOCTYPE html> <!--James Hylands w24017966-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<style>
+    #NavBarBack {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #NavBarBackText {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #NavBarCreateAccount {
+        background-color: #4C12A1;
+    }
+
+    #NavBarTitleText {
+        color: #fffaf0;
+    }
+
+    #AddressButton {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #AccountSubmitButton {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #TandCButton {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+</style>
+
+<body>
+<nav class="navbar" id="NavBarCreateAccount">
+    <div class="container-fluid">
+        <a class="navbar-brand" id="NavBarBackText" href="Login.html"><- Back</a>
+        <h1 class="text-center" id="NavBarTitleText">Create Account</h1>
+    </div>
+</nav>
+
+<div class="container my-3">
+    <form>
+        <div class="mb-3">
+            <label for="email" class="form-label">Enter your Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="Email Address" required>
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">Enter your Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Password" required>
+        </div>
+        <p class="text-center">Password must contain x,y,z</p>
+        <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Enter Postcode">
+            <div class="input-group-append">
+                <a href="EnterAddress.html" class="btn btn-outline-secondary" id="AddressButton" type="button"
+                   onclick="PostCode()">Use Current Location</a>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Enter your Full Name</label>
+            <input type="text" class="form-control" id="FullName" placeholder="Full Name" required>
+        </div>
+        <div class="mb-3">
+            <p class="text-center">Please fill all information on this page.</p>
+            <p class="text-center">Creating an account accepts our Terms and Conditions. Check below to read.</p>
+        </div>
+        <div class="d-flex justify-content-center my-4">
+            <button type="submit" onclick="Account()" class="btn btn-primary" id="AccountSubmitButton">Create Account
+            </button>
+
+        </div>
+        <div class="mb-3">
+            <p class="text-center">Shelters may need more information than this and may ask for it.</p>
+        </div>
+    </form>
+    <div class="d-flex justify-content-center my-4">
+        <button class="btn btn-primary" id="TandCButton">Terms and Conditions</button>
+    </div>
+</div>
+</body>
+</html>

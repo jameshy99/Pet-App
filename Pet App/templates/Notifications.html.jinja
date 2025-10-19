@@ -1,0 +1,164 @@
+<!DOCTYPE html> <!--James Hylands w24017966-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<style>
+    #NavBarBackText {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #NavBarNotifications {
+        background-color: #4C12A1;
+    }
+
+    #NavBarTitleText {
+        color: #fffaf0;
+    }
+
+    #PushNotifications {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #fffaf0;
+        border: 2px solid #4C12A1;
+        padding: 10px 20px;
+        width: 100%;
+        height: 100px;
+
+    }
+
+    #NotificationSwitch {
+        background-color: #fffaf0;
+        color: #fffaf0;
+        margin-right: 10px;
+    }
+
+    #CustomNotificationSwitch {
+        background-color: #fffaf0;
+        color: #fffaf0;
+        margin-right: 10px;
+    }
+
+    #PushNotifications .form-check {
+        margin: 0;
+        display: flex;
+        align-items: center;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px auto;
+        text-align: left;
+
+    }
+
+    th, td {
+        padding: 0px;
+        border-color: #BFC0C2;
+    }
+
+    th {
+        background-color: #4C12A1;
+    }
+
+    #RemovePetButton {
+        background-color: #4C12A1;
+        colour: #fffaf0;
+    }
+
+    #AddButton {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #DoneButton {
+        background-color: #4C12A1;
+        color: #fffaf0;
+        border: none;
+        width: 75%;
+        height: 50px;
+        position: fixed;
+        bottom: 50px;
+    }
+
+    #CustomPets {
+        display: flex;
+        align-items: center;
+        background-color: #fffaf0;
+        border: 2px solid #4C12A1;
+        padding: 10px 20px;
+        width: 100%;
+        height: 100px;
+    }
+</style>
+<body>
+<nav class="navbar" id="NavBarNotifications">
+    <div class="container-fluid">
+        <a class="navbar-brand" id="NavBarBackText" href="Account.html"><- Back</a>
+        <h2 class="text-center" id="NavBarTitleText">Notification Preferences</h2>
+    </div>
+</nav>
+<div class="container my-3">
+    <div id="PushNotifications">
+        <span>Push Notifications</span>
+        <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" role="switch" id="NotificationSwitch">
+        </div>
+    </div>
+</div>
+<div class="container my-3">
+    <div id="PushNotifications">
+        <span>Custom PushNotifications</span>
+        <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" role="switch" id="CustomNotificationSwitch">
+        </div>
+    </div>
+</div>
+<div class="container my-3">
+    <div id="CustomPets">
+        <div class="input-group my-3">
+            <h5>What type of pet would you like to receive alerts about?</h5>
+            <button type="button" id="AddButton" class="btn btn-primary">Add</button>
+        </div>
+    </div>
+</div>
+<div class="container my-3">
+    <table>
+        <tbody>
+        <tr>
+            <td>Type of Pet 1</td>
+            <td class="text-end">
+                <button class="btn btn-primary" id="RemovePetButton">Remove</button>
+            </td>
+        </tr>
+        <tr>
+            <td>Type of Pet 2</td>
+            <td class="text-end">
+                <button class="btn btn-primary" id="RemovePetButton">Remove</button>
+            </td>
+        </tr>
+        <tr>
+            <td>Type of Pet 3</td>
+            <td class="text-end">
+                <button class="btn btn-primary" id="RemovePetButton">Remove</button>
+            </td>
+        </tr>
+
+        </tbody>
+    </table>
+</div>
+<nav class="navbar fixed-bottom" id="Done">
+    <div class="container-fluid d-flex justify-content-center">
+        <button id="DoneButton" class="btn btn-primary">Done</button>
+    </div>
+</nav>
+
+</body>
+</html>

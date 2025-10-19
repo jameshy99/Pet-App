@@ -1,0 +1,85 @@
+<!DOCTYPE html> <!--James Hylands w24017966-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0,user-scalable=0"/>
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<style>
+    #NavBarBack {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #NavBarBackText {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #NavBarTitleText {
+        color: #fffaf0;
+    }
+
+    #ForgotPassword {
+        background-color: #4C12A1
+
+    }
+
+    #GoogleButton {
+        background-color: #4C12A1;
+    }
+
+    #LoginButton {
+        background-color: #4C12A1;
+        color: #fffaf0;
+    }
+
+    #CreateAccountBtn {
+        background-color: #4C12A1;
+    }
+
+</style>
+
+<body>
+
+<nav class="navbar" id="NavBarBack">
+    <div class="container-fluid">
+        <a class="navbar-brand" id="NavBarBackText" href="FrontPage.html"><- Back</a>
+        <h1 class="text-center" id="NavBarTitleText">Login</h1>
+    </div>
+</nav>
+
+<div class="container my-3">
+    <form>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter your password" required>
+        </div>
+    </form>
+    <div class="container my-3">
+        <div class="d-flex justify-content-en">
+            <a href="ForgotPassword.html" class="btn btn-primary" id="ForgotPassword">Forgotten Password?</a>
+        </div>
+        <div class="d-flex justify-content-center my-4">
+            <button type="submit" class="btn btn-primary" id="LoginButton">Login to the Application</button>
+        </div>
+        <div class="d-flex justify-content-center my-3">
+            <a href="SearchPage.html" type="submit" class="btn btn-primary" id="GoogleButton">Login with Google</a>
+        </div>
+    </div>
+    <p class="text-center">If you do not already have an account you can create one below.</p>
+    <div class="d-flex justify-content-center my-3">
+        <a href="CreateAccount.html" id="CreateAccountBtn" class="btn btn-primary">Create an Account</a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</div>
+</body>
+
+</html>

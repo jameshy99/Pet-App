@@ -1,0 +1,120 @@
+<!DOCTYPE html> <!--James Hylands w24017966-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>Messages</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        #NavBarExtMessages {
+            background-color: #4C12A1;
+
+        }
+
+        #NavBarTitleText {
+            color: #fffaf0;
+        }
+
+        #Back {
+            margin-left: 10px;
+            background-color: #4C12A1;
+            colour: #fffaf0;
+        }
+
+        #StartCall {
+            margin-right: 10px;
+            background-color: #4C12A1;
+            colour: #fffaf0;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        #ChatMessages {
+            padding: 15px;
+            height: 400px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .message-sent {
+            background-color: #4C12A1;
+            color: #fffaf0;
+            margin-left: auto;
+            text-align: right;
+            padding: 10px;
+            border-radius: 8px;
+            max-width: 70%;
+        }
+
+        .message-received {
+            background-color: #fffaf0;
+            margin-right: auto;
+            text-align: left;
+            padding: 10px;
+            border-radius: 8px;
+            max-width: 70%;
+        }
+
+        .chat.img {
+            background-color: #ebebeb;
+            margin-right: auto;
+            text-align: left;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .chat.img img {
+            max-width: 100%;
+            max-height: 100px;
+            object-fit: contain;
+        }
+
+
+    </style>
+<body>
+<nav class="navbar" id="NavBarExtMessages">
+    <div class="container-fluid">
+        <h5 class="text-center" id="NavBarTitleText">Shelter Name</h5>
+    </div>
+</nav>
+<div class="container my-3">
+    <div class="container">
+        <a class="btn btn-primary flex-start" href="Messages.html" id="Back"><- Back</a>
+        <a class="btn btn-primary flex-end" href="VideoCall.html" id="StartCall">Start Video Call</a>
+    </div>
+</div>
+<div class="chat-container" id="ChatContainer">
+</div>
+<div class="container" id="ChatMessages">
+    <div class="chat img">
+        <img src="img/ShelterLogo.jpg" alt="Shelter Logo">
+    </div>
+    <div class="card message-received">
+        <p>Text Content</p>
+        <span class="timestamp">Time</span>
+    </div>
+    <div class="card message-sent" id=>
+        <p>Text Content</p>
+        <span class="timestamp">Time</span>
+    </div>
+    <div class="card message-received">
+        <p>Text Content</p>
+        <span class="timestamp">Time</span>
+    </div>
+    <div class="card message-sent">
+        <p>Text Content</p>
+        <span class="timestamp">Time</span>
+    </div>
+
+    <nav class="navbar fixed-bottom" id="NavBarSendMessages">
+
+    </nav>
+</body>
+</html>
